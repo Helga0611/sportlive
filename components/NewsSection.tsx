@@ -2,21 +2,29 @@ import { news } from "@/lib/data";
 
 export default function NewsSection() {
   return (
-    <section className="mx-auto max-w-7xl px-4 pt-10" id="tin-tuc">
+    <section className="mx-auto max-w-7xl px-4 pt-10" id="tin-tuc-home">
       <div className="flex items-center justify-between">
         <h2 className="text-xl font-extrabold">📰 Tin tức & nhận định</h2>
-        <a href="#" className="text-sm font-semibold text-gold hover:underline">
+        <a
+          href="/tin-tuc"
+          className="text-sm font-semibold text-gold hover:underline"
+        >
           Xem tất cả →
         </a>
       </div>
       <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {news.map((n) => (
+        {news.slice(0, 4).map((n) => (
           <article
             key={n.id}
             className="group overflow-hidden rounded-xl bg-surface transition-colors hover:bg-surface-2"
           >
-            <div className="flex aspect-video items-center justify-center bg-gradient-to-br from-surface-2 to-surface-3 text-3xl">
-              ⚽
+            <div className="aspect-video overflow-hidden">
+              <img
+                src={n.image}
+                alt={n.title}
+                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                loading="lazy"
+              />
             </div>
             <div className="p-4">
               <div className="flex items-center gap-2 text-[11px] text-muted">

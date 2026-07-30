@@ -28,7 +28,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="vi">
-      <body className="antialiased">{children}</body>
+      <body className="bg-art antialiased">{children}</body>
     </html>
   );
 }

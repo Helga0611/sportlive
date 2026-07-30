@@ -45,7 +45,10 @@ export default function MatchList() {
         <h2 className="text-xl font-extrabold">
           ⚽ Lịch thi đấu & kết quả
         </h2>
-        <a href="#" className="text-sm font-semibold text-gold hover:underline">
+        <a
+          href="/lich-thi-dau"
+          className="text-sm font-semibold text-gold hover:underline"
+        >
           Xem tất cả →
         </a>
       </div>

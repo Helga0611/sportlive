@@ -37,13 +37,44 @@ export type NewsItem = {
   category: string;
   date: string;
   excerpt: string;
+  image: string;
 };
 
 export const news: NewsItem[] = [
-  { id: "n1", title: "Vòng 12 khép lại với cơn mưa bàn thắng", category: "Tin tức", date: "2026-07-29", excerpt: "Tổng cộng 18 bàn thắng được ghi trong 5 trận đấu cuối tuần qua." },
-  { id: "n2", title: "Rồng Vàng FC công bố tân binh trẻ tuổi", category: "Chuyển nhượng", date: "2026-07-28", excerpt: "Tiền vệ 19 tuổi gia nhập với bản hợp đồng 3 năm." },
-  { id: "n3", title: "Nhận định lượt trận giữa tuần: Ai sẽ bứt phá?", category: "Nhận định", date: "2026-07-28", excerpt: "Cuộc đua top 3 đang nóng hơn bao giờ hết trước giai đoạn lượt về." },
-  { id: "n4", title: "BXH Vua phá lưới: Cuộc đua song mã", category: "Thống kê", date: "2026-07-27", excerpt: "Hai chân sút dẫn đầu chỉ cách nhau đúng một bàn thắng." },
+  { id: "n1", title: "Vòng 12 khép lại với cơn mưa bàn thắng", category: "Tin tức", date: "2026-07-29", excerpt: "Tổng cộng 18 bàn thắng được ghi trong 5 trận đấu cuối tuần qua.", image: "https://picsum.photos/seed/sport1/640/360" },
+  { id: "n2", title: "Rồng Vàng FC công bố tân binh trẻ tuổi", category: "Chuyển nhượng", date: "2026-07-28", excerpt: "Tiền vệ 19 tuổi gia nhập với bản hợp đồng 3 năm.", image: "https://picsum.photos/seed/sport2/640/360" },
+  { id: "n3", title: "Nhận định lượt trận giữa tuần: Ai sẽ bứt phá?", category: "Nhận định", date: "2026-07-28", excerpt: "Cuộc đua top 3 đang nóng hơn bao giờ hết trước giai đoạn lượt về.", image: "https://picsum.photos/seed/sport3/640/360" },
+  { id: "n4", title: "BXH Vua phá lưới: Cuộc đua song mã", category: "Thống kê", date: "2026-07-27", excerpt: "Hai chân sút dẫn đầu chỉ cách nhau đúng một bàn thắng.", image: "https://picsum.photos/seed/sport4/640/360" },
+  { id: "n5", title: "Hậu trường buổi tập trước derby thành phố", category: "Tin tức", date: "2026-07-26", excerpt: "Không khí căng thẳng nhưng đầy quyết tâm trước trận cầu tâm điểm.", image: "https://picsum.photos/seed/sport5/640/360" },
+  { id: "n6", title: "Chấn thương và cơ hội cho dàn cầu thủ trẻ", category: "Nhận định", date: "2026-07-25", excerpt: "Lứa U21 đang được trao nhiều phút thi đấu hơn bao giờ hết.", image: "https://picsum.photos/seed/sport6/640/360" },
+  { id: "n7", title: "Phong độ sân khách ấn tượng của Sao Băng United", category: "Thống kê", date: "2026-07-24", excerpt: "5 trận sân khách gần nhất: 4 thắng, 1 hoà — thành tích tốt nhất giải.", image: "https://picsum.photos/seed/sport7/640/360" },
+  { id: "n8", title: "Lịch thi đấu giai đoạn lượt về chính thức công bố", category: "Tin tức", date: "2026-07-23", excerpt: "Giai đoạn lượt về khởi tranh từ giữa tháng 8 với nhiều thay đổi.", image: "https://picsum.photos/seed/sport8/640/360" },
+];
+
+export type StandingRow = {
+  pos: number;
+  team: string;
+  played: number;
+  won: number;
+  drawn: number;
+  lost: number;
+  gd: number;
+  points: number;
+};
+
+export const standings: StandingRow[] = [
+  { pos: 1, team: "Rồng Vàng FC", played: 12, won: 9, drawn: 2, lost: 1, gd: 18, points: 29 },
+  { pos: 2, team: "Sao Băng United", played: 12, won: 8, drawn: 3, lost: 1, gd: 15, points: 27 },
+  { pos: 3, team: "Ánh Dương SC", played: 12, won: 7, drawn: 2, lost: 3, gd: 9, points: 23 },
+  { pos: 4, team: "Thăng Long FC", played: 12, won: 6, drawn: 3, lost: 3, gd: 6, points: 21 },
+  { pos: 5, team: "Hải Đăng FC", played: 12, won: 5, drawn: 4, lost: 3, gd: 3, points: 19 },
+  { pos: 6, team: "Phượng Hoàng SC", played: 12, won: 5, drawn: 2, lost: 5, gd: 0, points: 17 },
+  { pos: 7, team: "Biển Xanh FC", played: 12, won: 4, drawn: 3, lost: 5, gd: -3, points: 15 },
+  { pos: 8, team: "Sư Tử Đỏ", played: 12, won: 3, drawn: 5, lost: 4, gd: -4, points: 14 },
+  { pos: 9, team: "Đại Bàng Xanh", played: 12, won: 3, drawn: 4, lost: 5, gd: -6, points: 13 },
+  { pos: 10, team: "Núi Lửa United", played: 12, won: 3, drawn: 2, lost: 7, gd: -9, points: 11 },
+  { pos: 11, team: "Bạch Mã FC", played: 12, won: 2, drawn: 3, lost: 7, gd: -12, points: 9 },
+  { pos: 12, team: "Gió Bấc FC", played: 12, won: 1, drawn: 3, lost: 8, gd: -17, points: 6 },
 ];
 
 export const chatMessages = [
